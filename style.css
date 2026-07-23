@@ -40,4 +40,14 @@ text-decoration:none;
 
 h1{
 color:blue;
+
+  @media (max-width: 600px) {
+    .container {
+        width: 90% !important;
+        padding: 15px !important;
+    }
+    input, button, textarea {
+        font-size: 16px !important;
+    }
 }
+

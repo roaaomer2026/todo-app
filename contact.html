@@ -1,32 +1,150 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<title>تواصل معنا</title>
-<link rel="stylesheet" href="style.css">
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
+        body {
+            background-color: #12131C;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .form-section, .info-section {
+            background-color: #1A1C29;
+            padding: 30px;
+            border-radius: 12px;
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            background-color: #242738;
+            border: 1px solid #33374C;
+            border-radius: 6px;
+            color: #fff;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #ff9800;
+        }
+
+        .submit-btn {
+            background-color: #ff9800;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 15px;
+            width: 100%;
+        }
+
+        .submit-btn:hover {
+            background-color: #e68a00;
+        }
+
+        .info-section h3 {
+            margin-bottom: 20px;
+            color: #fff;
+            text-align: center;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            color: #bbb;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .map-box {
+            background-color: #242738;
+            border-radius: 8px;
+            height: 180px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            color: #888;
+        }
+    </style>
+</head>
 <body>
 
-<div class="container">
+    <div class="container">
+        <!-- قسم النموذج -->
+        <div class="form-section">
+            <form>
+                <div class="form-group">
+                    <label>👤 الاسم الكامل</label>
+                    <input type="text" placeholder="الاسم الكامل">
+                </div>
+                <div class="form-group">
+                    <label>✉️ البريد الإلكتروني</label>
+                    <input type="email" placeholder="example@email.com">
+                </div>
+                <div class="form-group">
+                    <label>📞 رقم الهاتف</label>
+                    <input type="tel" placeholder="+1 234 567 890">
+                </div>
+                <div class="form-group">
+                    <label>🏷️ الموضوع</label>
+                    <input type="text" placeholder="موضوع الرسالة">
+                </div>
+                <div class="form-group">
+                    <label>💬 الرسالة</label>
+                    <textarea rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">إرسال</button>
+            </form>
+        </div>
 
-<h1>تواصل معنا</h1>
-
-<p>البريد الإلكتروني</p>
-
-<p>info@dailytasks.com</p>
-
-<p>الهاتف</p>
-
-<p>0912345678</p>
-
-<br>
-
-<a href="home.html">
-العودة للرئيسية
-</a>
-
-</div>
+        <!-- قسم معلومات التواصل -->
+        <div class="info-section">
+            <h3>معلومات التواصل</h3>
+            <div class="info-item">✉️ support@example.com</div>
+            <div class="info-item">📞 +1 890 567 234</div>
+            <div class="map-box">
+                📍 خريطة الموقع
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
